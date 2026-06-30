@@ -1,0 +1,54 @@
+{
+  "candidateId": "ATS-92841",
+  "profile": {
+    "fullName": "Krish Kumar",
+    "primaryEmail": "krish.kumar23@gmail.com",
+    "phoneNumber": "+91 98765 43210",
+    "headline": "Software Engineer | Backend Developer",
+    "currentCompany": "Eightfold AI",
+    "currentTitle": "Software Engineering Intern",
+    "location": {
+      "city": "Chennai",
+      "country": "India"
+    },
+    "experience": [
+      {
+        "company": "Eightfold AI",
+        "title": "Software Engineering Intern",
+        "startDate": "2026-01-15",
+        "endDate": null,
+        "summary": "Worked on candidate profile normalization pipeline."
+      },
+      {
+        "company": "SRM Innovation Lab",
+        "title": "Research Intern",
+        "startDate": "2025-06-01",
+        "endDate": "2025-12-20",
+        "summary": "Built AI-powered SQL optimization system."
+      }
+    ],
+    "education": [
+      {
+        "institution": "SRM Institute of Science and Technology",
+        "degree": "B.Tech",
+        "field": "Computer Science Engineering",
+        "graduationYear": 2027
+      }
+    ],
+    "skills": [
+      "Python",
+      "React",
+      "JavaScript",
+      "Docker",
+      "FastAPI",
+      "SQL",
+      "Git",
+      "C++"
+    ],
+    "links": {
+      "linkedin": "https://linkedin.com/in/krishkumar",
+      "github": "https://github.com/krishkumar",
+      "portfolio": "https://krish.dev"
+    }
+  }
+}

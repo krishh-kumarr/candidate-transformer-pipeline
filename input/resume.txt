@@ -1,0 +1,20 @@
+Krish Kumar
+Email: krish.kumar@stanford.edu | Phone: +1 (415) 555-2671
+Links: https://linkedin.com/in/krishkumar | https://github.com/krishkumar | https://krishkumar.portfolio.com
+
+SUMMARY
+Passionate AI researcher and systems architect with extensive expertise in machine learning systems, distributed computing, and agentic coding workflows.
+
+TECHNICAL SKILLS
+Languages: C++, Python, TypeScript, Go, SQL
+Cloud & Infrastructure: Kubernetes, Docker, AWS, GCP, CI/CD
+AI & ML: Machine Learning, Deep Learning, Large Language Models, PyTorch
+
+EXPERIENCE
+Eightfold AI – Staff AI Engineer
+Jan 2023 – Present
+• Architected scalable ETL data transformer processing millions of candidate profiles with deterministic conflict resolution.
+
+Google – Senior Software Engineer
+06/2020 – 12/2022
+• Designed distributed backend services handling high-throughput search queries.

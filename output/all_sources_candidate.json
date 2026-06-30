@@ -1,0 +1,218 @@
+{
+  "candidate_id": "87f18c8e",
+  "full_name": "Krish Kumar",
+  "emails": [
+    "krish@gmail.com",
+    "krish.kumar@stanford.edu"
+  ],
+  "phones": [
+    "+919876543210",
+    "+14155552671"
+  ],
+  "location": {
+    "city": "",
+    "region": "",
+    "country": ""
+  },
+  "links": {
+    "linkedin": "https://linkedin.com/in/krishkumar",
+    "github": "https://github.com/krishkumar",
+    "portfolio": "https://krishkumar.portfolio.com",
+    "other": []
+  },
+  "headline": "Candidate: Krish Kumar\nRecruiter Assessment Notes:\nSpoke with Krish on phone at 9876543210. Also ema...",
+  "years_experience": 10.0,
+  "skills": [
+    {
+      "name": "JavaScript",
+      "confidence": 1.0,
+      "sources": [
+        "input/ats.json",
+        "input/notes.txt"
+      ]
+    },
+    {
+      "name": "Python",
+      "confidence": 1.0,
+      "sources": [
+        "input/ats.json",
+        "input/resume.txt"
+      ]
+    },
+    {
+      "name": "C++",
+      "confidence": 1.0,
+      "sources": [
+        "input/ats.json"
+      ]
+    },
+    {
+      "name": "Machine Learning",
+      "confidence": 1.0,
+      "sources": [
+        "input/ats.json",
+        "input/resume.txt"
+      ]
+    },
+    {
+      "name": "AWS",
+      "confidence": 1.0,
+      "sources": [
+        "input/ats.json",
+        "input/resume.txt"
+      ]
+    },
+    {
+      "name": "TypeScript",
+      "confidence": 0.9,
+      "sources": [
+        "input/resume.txt"
+      ]
+    },
+    {
+      "name": "Go",
+      "confidence": 0.9,
+      "sources": [
+        "input/resume.txt"
+      ]
+    },
+    {
+      "name": "Deep Learning",
+      "confidence": 0.9,
+      "sources": [
+        "input/resume.txt"
+      ]
+    },
+    {
+      "name": "Kubernetes",
+      "confidence": 0.9,
+      "sources": [
+        "input/resume.txt",
+        "input/notes.txt"
+      ]
+    },
+    {
+      "name": "GCP",
+      "confidence": 0.9,
+      "sources": [
+        "input/resume.txt"
+      ]
+    },
+    {
+      "name": "Docker",
+      "confidence": 0.9,
+      "sources": [
+        "input/resume.txt"
+      ]
+    },
+    {
+      "name": "CI/CD",
+      "confidence": 0.9,
+      "sources": [
+        "input/resume.txt"
+      ]
+    },
+    {
+      "name": "SQL",
+      "confidence": 0.9,
+      "sources": [
+        "input/resume.txt"
+      ]
+    },
+    {
+      "name": "PyTorch",
+      "confidence": 0.9,
+      "sources": [
+        "input/resume.txt"
+      ]
+    },
+    {
+      "name": "Languages: C++",
+      "confidence": 0.9,
+      "sources": [
+        "input/resume.txt"
+      ]
+    },
+    {
+      "name": "AI & ML: Machine Learning",
+      "confidence": 0.9,
+      "sources": [
+        "input/resume.txt"
+      ]
+    },
+    {
+      "name": "Large Language Models",
+      "confidence": 0.9,
+      "sources": [
+        "input/resume.txt"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Eightfold AI",
+      "title": "Staff AI Engineer",
+      "start": "",
+      "end": "",
+      "summary": "Role from ATS export",
+      "confidence": 1.0,
+      "source": "input/ats.json"
+    },
+    {
+      "company": "Google",
+      "title": "Software Engineer",
+      "start": "Present",
+      "end": "Present",
+      "summary": "Current role from Recruiter CSV",
+      "confidence": 0.95,
+      "source": "input/recruiter.csv"
+    },
+    {
+      "company": "Jan 2023",
+      "title": "Present",
+      "start": "",
+      "end": "Present",
+      "summary": "Parsed from resume experience line",
+      "confidence": 0.9,
+      "source": "input/resume.txt"
+    },
+    {
+      "company": "06/2020",
+      "title": "12/2022",
+      "start": "",
+      "end": "",
+      "summary": "Parsed from resume experience line",
+      "confidence": 0.9,
+      "source": "input/resume.txt"
+    },
+    {
+      "company": "Google",
+      "title": "Software Engineer before moving to Eightfold AI",
+      "start": "",
+      "end": "",
+      "summary": "Inferred from Recruiter Notes",
+      "confidence": 0.6,
+      "source": "input/notes.txt"
+    }
+  ],
+  "_confidence": {
+    "full_name": 1.0,
+    "headline": 0.6,
+    "emails": 1.0,
+    "phones": 1.0,
+    "skills": 1.0,
+    "experience": 1.0
+  },
+  "_provenance": {
+    "full_name": "input/ats.json",
+    "headline": "input/notes.txt",
+    "emails": [
+      "input/ats.json",
+      "input/resume.txt"
+    ],
+    "phones": [
+      "input/ats.json",
+      "input/resume.txt"
+    ]
+  }
+}

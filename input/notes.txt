@@ -1,0 +1,6 @@
+Candidate: Krish Kumar
+Recruiter Assessment Notes:
+Spoke with Krish on phone at 9876543210. Also emailed krish@gmail.com.
+He has solid experience in C Plus Plus, Javascript, and Kubernetes.
+Worked at Google as Software Engineer before moving to Eightfold AI.
+Strong cultural fit and high confidence candidate.
