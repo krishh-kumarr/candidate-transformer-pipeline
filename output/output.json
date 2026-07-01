@@ -1,22 +1,26 @@
 {
-  "candidate_id": "4e8ed7a2",
+  "candidate_id": "ATS-92841",
   "full_name": "Krish Kumar",
   "emails": [
-    "krish@gmail.com",
-    "krish.kumar@stanford.edu"
+    "krish.kumar23@gmail.com",
+    "krishneerajkumar@gmail.com"
   ],
   "phones": [
     "+919876543210",
-    "+14155552671"
+    "+919016246949"
   ],
-  "location": null,
+  "location": {
+    "city": "Chennai",
+    "region": "Tamil Nadu",
+    "country": "IN"
+  },
   "links": {
     "linkedin": "https://linkedin.com/in/krishkumar",
     "github": "https://github.com/krishkumar",
-    "portfolio": "https://krishkumar.portfolio.com"
+    "portfolio": "https://krish.dev"
   },
-  "headline": "Staff AI Engineer at Eightfold AI",
-  "years_experience": 3.5,
+  "headline": "Software Engineer | Backend Developer",
+  "years_experience": 1.5,
   "skills": [
     {
       "name": "AWS"
@@ -25,45 +29,92 @@
       "name": "C++"
     },
     {
-      "name": "CI/CD"
-    },
-    {
       "name": "Deep Learning"
     },
     {
       "name": "Docker"
     },
     {
-      "name": "GCP"
+      "name": "FastAPI"
     },
     {
-      "name": "Go"
+      "name": "Git"
+    },
+    {
+      "name": "Java"
     },
     {
       "name": "JavaScript"
     },
     {
-      "name": "Kubernetes"
+      "name": "Machine Learning"
     },
     {
-      "name": "Machine Learning"
+      "name": "Node.js"
     },
     {
       "name": "Python"
     },
     {
+      "name": "React"
+    },
+    {
       "name": "SQL"
+    },
+    {
+      "name": "Swift"
+    },
+    {
+      "name": "SwiftUI"
+    },
+    {
+      "name": "Xcode"
     }
   ],
   "experience": [
     {
+      "company": "Infosys",
+      "title": "iOS Developer Intern",
+      "start": "2026-03",
+      "end": "2026-04",
+      "summary": "Developed and tested iOS features using Swift and Xcode, following SwiftUI best practices; built a Fleet Management System application. Implemented API integration and data handling to improve responsiveness, stability, and main- tainability. Worked in an Agile workflow with Git, code reviews, and documentation."
+    },
+    {
       "company": "Eightfold AI",
-      "title": "Staff AI Engineer",
-      "start": "2023-01",
-      "end": "Present",
-      "summary": "Role from ATS export"
+      "title": "Software Engineering Intern",
+      "start": "2026-01",
+      "end": null,
+      "summary": "Worked on candidate profile normalization pipeline."
+    },
+    {
+      "company": "SRM Innovation Lab",
+      "title": "Research Intern",
+      "start": "2025-06",
+      "end": "2025-12",
+      "summary": "Built AI-powered SQL optimization system."
+    },
+    {
+      "company": "Samsung PRISM",
+      "title": "Virtual R&D Intern",
+      "start": "2025-04",
+      "end": "2025-08",
+      "summary": "Built a web app for backend developers to analyse and optimise SQL queries, improving database performance and efficiency. Collaborated with engineers on query performance improvements, indexing strategies, and data- base tuning. Researched backend developer workflows to tailor tooling for real-world use cases."
+    },
+    {
+      "company": "Unicum Finance Consultant",
+      "title": "Frontend Developer Intern",
+      "start": "2025-03",
+      "end": "2025-04",
+      "summary": "Developed frontend for a distribution application to manage and track product details across inventory workflows. Built responsive UI components and reusable screens to improve usability and delivery speed."
     }
   ],
-  "education": null,
-  "overall_confidence": 0.77
+  "education": [
+    {
+      "institution": "SRM Institute of Science and Technology",
+      "degree": "B.Tech",
+      "field": "Computer Science Engineering",
+      "end_year": "2027"
+    }
+  ],
+  "overall_confidence": 0.95
 }
